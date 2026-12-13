@@ -12,7 +12,7 @@ DomoCave suit chaque bouteille de votre cave : où elle est, ce que c'est, quand
 | Faire mes premiers pas | [Premiers pas](Premiers-pas) |
 | Montrer ma carte des vins aux invités | [Carte des invités](Carte-des-invités) |
 | Lire la température, allumer la lumière, piloter une clim | [Domotique](Domotique) |
-| Utiliser la caméra du téléphone (HTTPS) | [HTTPS et caméra](HTTPS-et-caméra) |
+| Utiliser la caméra du téléphone (HTTPS) | [HTTPS et caméra](HTTPS‐et‐caméra) |
 | Résoudre un problème | [Questions fréquentes](FAQ) |
 
 ## Liens utiles
