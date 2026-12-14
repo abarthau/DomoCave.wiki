@@ -8,6 +8,8 @@ DomoCave se connecte à **Jeedom** ou à **Home Assistant** (un seul à la fois)
 
 Tout se règle dans **Configuration > Domotique**.
 
+![Configuration > Domotique](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/domotique.png)
+
 ## Home Assistant
 
 1. Dans Home Assistant, créez un **jeton d'accès longue durée** (votre profil, tout en bas).
@@ -23,6 +25,8 @@ Renseignez l'adresse, la clé API et les identifiants des commandes (températur
 
 ## Commandes de la cave
 
+![Climat de la cave, lumière et clim sur le tableau de bord](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/statistiques.png)
+
 Sur le tableau de bord, les boutons de lumière et de clim apparaissent dès qu'ils sont configurés.
 
 - La lumière peut s'éteindre automatiquement au bout d'un délai choisi. Ce minuteur est perdu si le serveur redémarre.
@@ -34,6 +38,8 @@ Sur le tableau de bord, les boutons de lumière et de clim apparaissent dès qu'
 Avec Home Assistant ou Jeedom, le bouton **Importer l'historique**  (1 à 365 jours) récupère les moyennes horaires passées pour remplir les courbes.
 
 ## Widget
+
+<img src="https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/widget.png" alt="Widget" width="420">
 
 Dans un design Jeedom, ajoutez un élément Texte/HTML avec le code donné dans Configuration > Widget :
 

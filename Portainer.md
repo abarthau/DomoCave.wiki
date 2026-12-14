@@ -65,4 +65,4 @@ Ouvrez la pile, cliquez sur **Update the stack** et activez **Re-pull image**.
 - **« unauthorized » au téléchargement** : l'image n'est pas encore publique côté GitHub. Réessayez plus tard ou signalez-le dans les [tickets](https://github.com/abarthau/domocave/issues).
 - **« permission denied » avec un dossier monté** : l'utilisateur 1000 n'a pas le droit d'écrire dans ce dossier.
 - **Les téléphones n'atteignent pas la carte des vins** : vérifiez l'adresse du QR code dans Configuration > Général. Elle doit être l'adresse du serveur et le bon port.
-- **La caméra ne s'ouvre pas** : il faut du HTTPS, voir [HTTPS et caméra](HTTPS-et-caméra).
+- **La caméra ne s'ouvre pas** : il faut du HTTPS, voir [HTTPS et caméra](HTTPS‐et‐caméra).

@@ -7,13 +7,17 @@
    - par **lecture de l'étiquette** ;
    - par **saisie assistée**, avec suggestions issues de votre cave et d'un catalogue d'appellations.
 4. **Complétez la fiche** : appellation, millésime, cépages, période de garde, température de service, temps d'aération / carafage, prix, notes.
-5. **Consultez le tableau de bord** : remplissage, valeur, répartition, liste « à boire maintenant », carte de France des origines.
+5. **Consultez le tableau de bord**
+
+![Tableau de bord et statistiques](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/statistiques.png) : remplissage, valeur, répartition, liste « à boire maintenant », carte de France des origines.
 
 ## Recherche par IA (facultatif)
 
 Dans Configuration > IA, saisissez votre propre clé Gemini ou Claude. Elle est enregistrée sur votre serveur, jamais dans les sauvegardes. Sans clé, vous pouvez coller une réponse obtenue ailleurs (Gemini, Copilot) pour remplir une fiche.
 
 ## Accords mets-vins
+
+![Accord mets-vins](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/accord-mets-vins.png)
 
 Bouton **Accord mets-vins** : choisissez ou tapez un plat. DomoCave classe les bouteilles de votre cave, propose les trois meilleures et explique pourquoi. Aucune connexion ni IA n'est nécessaire. L'onglet **Liste de course** signale les appellations qui manquent à votre cave.
 

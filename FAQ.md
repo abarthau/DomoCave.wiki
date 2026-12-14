@@ -13,7 +13,7 @@ Arrêtez DomoCave et supprimez `auth.json` dans le dossier des données. Si vous
 Après 10 essais ratés, l'adresse concernée est bloquée une minute.
 
 **La caméra ne s'ouvre pas sur mon téléphone.**
-Il faut du HTTPS : voir [HTTPS et caméra](HTTPS-et-caméra), ou utilisez « Analyser une photo ».
+Il faut du HTTPS : voir [HTTPS et caméra](HTTPS‐et‐caméra), ou utilisez « Analyser une photo ».
 
 **Mes invités n'arrivent pas à ouvrir la carte.**
 Vérifiez qu'ils sont sur le même réseau et que l'adresse du QR code est celle du serveur, pas `localhost`. Sous Windows, autorisez DomoCave dans le pare-feu.
