@@ -39,6 +39,8 @@ Avec Home Assistant ou Jeedom, le bouton **Importer l'historique**  (1 à 365 jo
 
 ## Widget
 
+Les réglages (contenu, apparence, petit logo DomoCave, adresse du serveur, taille du cadre) s'enregistrent automatiquement sur le serveur. Un **jeton** facultatif protège l'adresse du widget : son état (présent ou absent) est affiché en haut de Configuration > Widget, avec les boutons pour le générer ou le retirer.
+
 <img src="https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/widget.png" alt="Widget" width="420">
 
 Dans un design Jeedom, ajoutez un élément Texte/HTML avec le code donné dans Configuration > Widget :

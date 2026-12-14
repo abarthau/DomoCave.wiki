@@ -4,7 +4,7 @@
 Dans le dossier `data/` (Docker : le volume `/data`, Windows : `%APPDATA%\DomoCave`). Le fichier principal est `data.json`, lisible et facile à sauvegarder.
 
 **Mes données partent-elles sur Internet ?**
-Non. DomoCave ne contacte l'extérieur que pour les fonctions que vous déclenchez : recherche de code-barres, recherche ou lecture d'étiquette par IA avec votre clé, moteur de lecture d'étiquette.
+Non. DomoCave ne contacte l'extérieur que pour les fonctions que vous déclenchez : recherche de code-barres, vérification des mises à jour (bouton dans Configuration > Version et fichiers), recherche ou lecture d'étiquette par IA avec votre clé, moteur de lecture d'étiquette.
 
 **J'ai oublié mon mot de passe.**
 Arrêtez DomoCave et supprimez `auth.json` dans le dossier des données. Si vous utilisez `CAVE_PASSWORD`, c'est ce mot de passe qui s'applique de nouveau. Vos vins ne sont pas touchés.
