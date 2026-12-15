@@ -6,6 +6,8 @@ Un QR code ouvre la carte des vins sur le téléphone de vos invités, sans comp
 
 <img src="https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/invites-accord.png" alt="Quel vin pour ce plat, sur téléphone" width="260">
 
+<img src="https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/carte-invites.gif" alt="Démo de la carte des invités" width="260">
+
 - La liste des vins, avec filtres.
 - « Quel vin pour ce plat ? », comparaison de deux vins, aide au choix.
 - Le choix d'un vin et leurs préférences.

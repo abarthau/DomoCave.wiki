@@ -11,6 +11,8 @@
 
 ![Tableau de bord et statistiques](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/statistiques.png) : remplissage, valeur, répartition, liste « à boire maintenant », carte de France des origines.
 
+![Casiers et fiche d'un vin](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/casiers-fiche.gif)
+
 ## Recherche par IA (facultatif)
 
 Dans Configuration > IA, saisissez votre propre clé Gemini ou Claude. Elle est enregistrée sur votre serveur, jamais dans les sauvegardes. Sans clé, vous pouvez coller une réponse obtenue ailleurs (Gemini, Copilot) pour remplir une fiche.
@@ -18,6 +20,8 @@ Dans Configuration > IA, saisissez votre propre clé Gemini ou Claude. Elle est 
 ## Accords mets-vins
 
 ![Accord mets-vins](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/accord-mets-vins.png)
+
+![Démo accord mets-vins](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/accord-mets-vins.gif)
 
 Bouton **Accord mets-vins** : choisissez ou tapez un plat. DomoCave classe les bouteilles de votre cave, propose les trois meilleures et explique pourquoi. Aucune connexion ni IA n'est nécessaire. L'onglet **Liste de course** signale les appellations qui manquent à votre cave.
 

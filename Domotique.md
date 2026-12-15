@@ -10,6 +10,8 @@ Tout se règle dans **Configuration > Domotique**.
 
 ![Configuration > Domotique](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/domotique.png)
 
+
+![Climat de la cave](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/domotique-climat.gif)
 ## Home Assistant
 
 1. Dans Home Assistant, créez un **jeton d'accès longue durée** (votre profil, tout en bas).
@@ -39,6 +41,8 @@ Avec Home Assistant ou Jeedom, le bouton **Importer l'historique**  (1 à 365 jo
 
 ## Widget
 
+![Widget pour Jeedom](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/widget-jeedom.gif)
+
 Les réglages (contenu, apparence, petit logo DomoCave, adresse du serveur, taille du cadre) s'enregistrent automatiquement sur le serveur. Un **jeton** facultatif protège l'adresse du widget : son état (présent ou absent) est affiché en haut de Configuration > Widget, avec les boutons pour le générer ou le retirer.
 
 <img src="https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/widget.png" alt="Widget" width="420">
@@ -48,3 +52,9 @@ Dans un design Jeedom, ajoutez un élément Texte/HTML avec le code donné dans 
 ```html
 <iframe src="https://IP-DU-SERVEUR:3001/widget.html" style="width:520px;height:340px;border:0"></iframe>
 ```
+
+Si un jeton existe, le code fourni contient déjà `?t=...` à la fin de l'adresse : copiez-le tel quel.
+
+Pour Home Assistant, Configuration > Widget fournit une carte Lovelace `iframe` et des capteurs `rest` prêts à coller.
+
+Options utiles dans l'adresse du widget : `logo=1` (petit logo), `title=Mon titre`, `view=racks` ou `view=stats`, `theme=dark` ou `theme=light`.
