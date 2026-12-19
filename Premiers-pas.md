@@ -13,6 +13,17 @@
 
 ![Casiers et fiche d'un vin](https://raw.githubusercontent.com/abarthau/domocave/main/docs/screenshots/casiers-fiche.gif)
 
+## Bien réussir le scan des codes-barres et des étiquettes
+
+La lecture dépend surtout de la qualité de l'image. Pour de bons résultats :
+
+- **Un PC avec une webcam filaire** (USB) donne les résultats les plus fiables : l'image est stable et nette, et la caméra reste en place pendant que vous manipulez la bouteille.
+- **Un bon éclairage sur la bouteille** est le facteur le plus important. Une lumière douce et uniforme, sans reflet sur le verre ni sur le papier, évite les zones blanches qui masquent le code ou le texte.
+- **Une boîte à lumière pour photographie** (caisson ou tente de lumière avec éclairage intégré) aide beaucoup : fond uni, lumière diffuse, pas de reflets ni d'ombres. Le code-barres et l'étiquette sont alors lus plus vite et plus souvent du premier coup.
+- Tenez l'étiquette bien à plat face à la caméra, à quelques dizaines de centimètres, sans bouger au moment de la lecture.
+
+Sur un téléphone ou une tablette, le scan fonctionne aussi, mais il est plus sensible au flou et aux reflets. Si le scan en direct hésite, utilisez « Analyser une photo », ou la saisie assistée.
+
 ## Recherche par IA (facultatif)
 
 Dans Configuration > IA, saisissez votre propre clé Gemini ou Claude. Elle est enregistrée sur votre serveur, jamais dans les sauvegardes. Sans clé, vous pouvez coller une réponse obtenue ailleurs (Gemini, Copilot) pour remplir une fiche.
